@@ -33,7 +33,7 @@
     "oxlint": "^0.14.1",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
-    "zx": "^8.2.4"
+    "zx": "^8.8.5"
   },
   "lint-staged": {
     "packages/**/*.{js,ts,cjs,mjs,d.cts,d.mts,jsx,tsx,json,jsonc}": [
