@@ -51,6 +51,6 @@
     "typescript": "^5.7.2",
     "url-loader": "^4.1.1",
     "file-loader": "^6.2.0",
-    "vitest": "^2.1.8"
+    "vitest": "^4.1.0"
   }
 }
